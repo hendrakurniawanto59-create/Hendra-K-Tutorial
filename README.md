@@ -2,6 +2,10 @@
 
 Website publik memakai GitHub Pages; login admin dan penyimpanan postingan memakai Firebase. Buka `index.html` untuk melihat situs secara lokal.
 
+## SLI by Hendra K
+
+Homepage Subtitle Live Indonesia (SLI) ada di `sli.html`, dan kebijakan privasinya ada di `privacy-policy.html`. Saat ini alur overlay membuka Google Chrome untuk mengatur template dan mengaktifkan subtitle otomatis, lalu pengguna menyalin URL overlay ke Browser Source OBS Studio. Fitur login YouTube atau TikTok belum tersedia.
+
 ## Login admin dan database postingan
 
 Admin ada di `/admin.html`. Login memakai Google, lalu Firebase Authentication dan Firestore membatasi perubahan postingan ke email terverifikasi `hendrakurniawanto@gmail.com`. Pengunjung website membaca postingan dari koleksi Firestore `posts`.
